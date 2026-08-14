@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rams Instruments - Enquiry</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="header-box">
+    <div class="logo"><img src="images/logo.png" alt="Rams Instruments logo"><div class="logo-text"><h1>RAMS</h1><p>INSTRUMENTS</p></div></div>
+    <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="products.html">Products</a><a href="enquiry.html">Enquiry</a><a href="contact.html">Contact</a></nav>
+</div></header>
+
+<div class="page-title"><h2>Make an Enquiry</h2><p>Send us a message about a product you want.</p></div>
+
+<main class="content">
+<section>
+<form id="enquiryForm">
+    <label for="name">Full Name</label>
+    <input type="text" id="name" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" required>
+
+    <label for="phone">Phone Number</label>
+    <input type="text" id="phone" required>
+
+    <label for="product">Product</label>
+    <select id="product" required>
+        <option value="">Choose a product</option>
+        <option>Electronic Keyboard</option>
+        <option>Acoustic Guitar</option>
+        <option>Drum Set</option>
+        <option>Trumpet</option>
+        <option>Violin</option>
+        <option>Accessory</option>
+    </select>
+
+    <label for="message">Message</label>
+    <textarea id="message" required></textarea>
+
+    <button class="button" type="submit">Send Enquiry</button>
+    <p id="messageSent"></p>
+</form>
+</section>
+</main>
+
+<footer><p>Rams Instruments - Polokwane, Limpopo</p><p>&copy; 2026 Rams Instruments</p></footer>
+<script src="js/script.js"></script>
+</body>
+</html>
